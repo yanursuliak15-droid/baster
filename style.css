@@ -1,0 +1,49 @@
+h1{
+    text-align: center;
+    color:rgb(31, 215, 129)
+}
+body{
+    background-color:rgb(43, 0, 108) ;
+    
+  font-family: "Bebas Neue", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+img{
+  width: 260px;
+  height: 260px;
+  object-fit: cover;
+transition: all 0.5s;
+}
+.Baster-box{
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap:30px;
+}
+p{
+position: absolute;
+left: 0px;
+bottom: 0px;
+width: 260px;
+margin: 0px;
+text-align: center;
+font-weight:bold ;
+color: black;
+padding-top:15px ;
+padding-bottom:15px ;
+background: linear-gradient(transparent,rgb(99, 94, 102));
+transform: translateY(50px);
+transition: all 0.5s;
+}
+.B1{
+  position: relative;
+  overflow: hidden;
+}
+.B1:hover p{
+  transform: translateY(0px);
+}
+.B1:hover img{
+  transform:scale(1.1);
+  filter: brightness(80%);
+}
